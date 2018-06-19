@@ -1,6 +1,6 @@
 # Full suite Grafana, Prometheus, cAdvisor & without alert manager
-V1.0:
-## Queries:
+## V1.0:
+### Queries:
 	Uptime: sum(time() - sum(node_boot_time_seconds))
 
 	Filesystem usage : min((node_filesystem_files - node_filesystem_files_free )/ node_filesystem_files)
